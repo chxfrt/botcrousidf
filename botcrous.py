@@ -10,8 +10,8 @@ CHAT_ID = os.getenv("CHAT_ID")
 API_URL = "https://trouverunlogement.lescrous.fr/api/fr/search/42"
 SEEN_FILE = "seen.txt"
 
-# True pour tester Telegram, False en fonctionnement normal
-TEST_TELEGRAM = True
+# Mode test desactive
+TEST_TELEGRAM = False
 
 
 def log(msg):
